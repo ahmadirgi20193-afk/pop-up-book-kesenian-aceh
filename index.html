@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kesenian Tradisional Aceh — Buku Pop-Up Digital</title>
+  <meta name="description" content="Buku pop-up digital interaktif tentang tari, musik, dan seni pertunjukan Aceh untuk siswa Sekolah Dasar.">
+  <meta name="theme-color" content="#3b0813">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="at-cover">
+
+  <!-- Panggung: tirai, kelambu emas, lampu gantung, lantai kayu -->
+  <div class="curtain" aria-hidden="true"></div>
+  <div class="valance" aria-hidden="true"></div>
+  <div class="lamp lamp--l" aria-hidden="true"><i></i></div>
+  <div class="lamp lamp--r" aria-hidden="true"><i></i></div>
+  <div class="floor" aria-hidden="true"></div>
+
+  <header class="hud">
+    <div class="plaque" aria-live="polite">
+      <span class="badge" id="pageNum">1/8</span>
+      <span class="ptitle" id="pageTitle">Kesenian Tradisional Aceh</span>
+    </div>
+    <div class="tools">
+      <button class="tool" id="btnNarr" type="button" aria-label="Dengarkan narasi lagi" title="Dengarkan narasi lagi (N)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/><path d="M10 10l5 2-5 2z"/></svg>
+      </button>
+      <button class="tool" id="btnSound" type="button" aria-label="Matikan suara" aria-pressed="false" title="Suara (M)">
+        <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z"/><path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="tool" id="btnFull" type="button" aria-label="Layar penuh" title="Layar penuh (F)">
+        <svg class="i-enter" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="i-exit" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="deck">
+    <button class="nav nav--prev" id="btnPrev" type="button" aria-label="Halaman sebelumnya" disabled>
+      <span class="ico">◀</span>
+    </button>
+
+    <div class="stage-wrap">
+      <div class="stage" id="stage" role="img" aria-label="Halaman buku pop-up">
+        <img class="still" id="imgA" alt="" draggable="false">
+        <img class="still" id="imgB" alt="" draggable="false">
+        <video id="vid" playsinline webkit-playsinline preload="auto"></video>
+
+        <div class="cover-hint" id="coverHint">Ketuk untuk membuka buku</div>
+        <button class="skip" id="btnSkip" type="button">Lewati <span aria-hidden="true">⏭</span></button>
+        <div class="loading" id="loading" aria-hidden="true"><span></span></div>
+      </div>
+      <p class="rotate-hint">Putar HP ke samping agar buku tampil lebih besar.</p>
+    </div>
+
+    <button class="nav nav--next" id="btnNext" type="button" aria-label="Buka buku">
+      <span class="ico" id="nextIco">▶</span>
+      <span class="lbl" id="nextLbl"></span>
+    </button>
+  </main>
+
+  <noscript><p class="noscript">Buku ini membutuhkan JavaScript. Mohon aktifkan JavaScript di peramban Anda.</p></noscript>
+  <script src="js/app.js"></script>
+</body>
+</html>
