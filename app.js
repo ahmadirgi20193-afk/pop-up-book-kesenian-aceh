@@ -16,9 +16,9 @@
     'Tari Ranup Lampuan',
     'Kuis Mini: Yuk, Uji Pengetahuanmu!'
   ];
-  var IMG = function (n) { return 'images/gambar' + n + '.jpg'; };
-  var VID = function (n) { return 'video/video' + n + '.mp4'; };
-  var AUD = function (n) { return 'audio/audio' + n + '.mp3'; };
+  var IMG = function (n) { return 'gambar' + n + '.jpg'; };
+  var VID = function (n) { return 'video' + n + '.mp4'; };
+  var AUD = function (n) { return 'audio' + n + '.mp3'; };
 
   var $ = function (id) { return document.getElementById(id); };
   var body = document.body;
